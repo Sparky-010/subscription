@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Subscription Checkout | devChallenges.io</title>
+
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body>
+    <main class="main">
+
+        <section class="sec-1">
+            <img src="./neuralite-logo.svg" alt="logo">
+
+            <h1>Upgrade to Plus</h1>
+            <p>Upgrade today and take your AI-powered productivity to the next level.</p>
+
+            <form action="" class="form">
+                <label for="name">Billed to</label>
+                <input type="text" name="name" id="name" placeholder="Enter first & last name" required>
+
+                <label for="Pay">Payment Details</label>
+                <fieldset class="pay" id="pay">
+
+                    <div class="atm-container">
+                        <img src="./atm-card.svg" alt="atm-card">
+                        <p>Credit Card</p>
+                    </div>
+
+                    <div>
+                        <img src="./bank.svg" alt="bank">
+                        <p>Bank Transfer</p>
+                    </div>
+
+                    <div>
+                        <img src="./point-card.svg" alt="">
+                        <p>Points</p>
+                    </div>
+                </fieldset>
+
+                <label for="email">Email Address</label>
+                <input type="email" name="email" id="email"  placeholder="Enter email address" required>
+
+                <fieldset class="loc">
+                    <div>
+                        <label for="Country">Country</label>
+                        <select name="Country" id="Country">
+                            <option value="">Finland</option>
+                            <option value="">Cameroon</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="Code">Postal Code</label>
+                        <input type="text" name="Code" id="Code" placeholder="00270" required>
+                    </div>
+                </fieldset>
+
+                <fieldset class="mt-8 flex gap-4">
+                    <button type="reset" class="Cancel">Cancel</button>
+                    <button type="submit" class="submit">Subscribe</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section class="sec-2">
+
+            <h5>Starter Plan</h5>
+
+            <div class="div-1">
+                <fieldset class="m-pay">
+                    <input type="radio" name="pay" id="month" checked>
+                    <label for="month">
+                        <p class="time">Pay monthly</p>
+                        <p>$20/ Month/ Member</p>
+                    </label>
+                </fieldset>
+
+                <fieldset class="y-pay">
+                    <input type="radio" name="pay" id="year">
+                    <label for="year">
+                        <p class="time">Pay Annual</p>
+                        <p>$16/ Month/ Member</p>
+                    </label>
+                </fieldset>
+            </div>
+
+            <div class="conclusion">
+                <p class="t">Total</p>
+                <p>$20 / Month</p>
+            </div>
+
+            <p>
+                <span>🔓</span>
+                <span class="c-text">This environment is for demonstration purposes only. Please refrain from entering any actual sensitive data.</span>
+            </p>
+            <div class="img">
+                <img src="./Checkout-background@2x.png" alt="Checkout">
+            </div>
+        </section>
+
+    </main>
+    <div class="author-info">
+      Coded by <a href="https://sparky-010.github.io/dev" class="n">Ndembeze Kangmoh</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a>.
+    </div>
+  </body>
+</html>
